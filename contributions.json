@@ -1,48 +1,13 @@
 {
   "_note": "Public GitHub contribution calendar; streaks cover the displayed period.",
-  "_updated": "2026-12-26",
-  "total": 350,
-  "current_streak": 1,
+  "_updated": "2026-12-27",
+  "total": 353,
+  "current_streak": 3,
   "longest_streak": 11,
-  "active_days": 77,
-  "period_start": "2025-12-21",
-  "period_end": "2026-12-26",
+  "active_days": 79,
+  "period_start": "2025-12-28",
+  "period_end": "2026-12-27",
   "days": [
-    {
-      "date": "2025-12-21",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-22",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-23",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-24",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-25",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-26",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-27",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-28",
       "level": 0,
@@ -1860,48 +1825,16 @@
     },
     {
       "date": "2026-12-26",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2026-12-27",
+      "level": 1,
+      "count": 2
     }
   ],
   "weeks": [
-    [
-      {
-        "date": "2025-12-21",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-22",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-23",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-24",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-25",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-26",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-27",
-        "level": 0,
-        "count": 0
-      }
-    ],
     [
       {
         "date": "2025-12-28",
@@ -3822,8 +3755,45 @@
       },
       {
         "date": "2026-12-26",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 1
+      }
+    ],
+    [
+      {
+        "date": "2026-12-27",
+        "level": 1,
+        "count": 2
+      },
+      {
+        "date": "2026-12-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2027-01-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2027-01-02",
+        "count": 0,
+        "level": 0
       }
     ]
   ]
